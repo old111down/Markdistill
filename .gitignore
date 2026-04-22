@@ -57,6 +57,9 @@ ehthumbs.db
 Desktop.ini
 
 # ----- Project specific -----
+# Windows 批处理 run.bat 记录的 requirements 哈希（本地缓存）
+.markdistill_conda/
+
 # 转换产生的输出（用户文档，不入库）
 markdown_output/
 *_assets/
